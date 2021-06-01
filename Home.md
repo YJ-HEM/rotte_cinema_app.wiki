@@ -11,7 +11,9 @@ YJ-HEM 입니다!
 
 * 👦 김환수 HwanSu-K  
   * 프로젝트 기획 및 총괄  
+
 * 👧 박은지 nagosooo   
   * Backend 개발 및 DB설계 담당  
+
 * 👧 이민주 MinJu-L 
   * Frontend 개발 및 디자인 담당  
