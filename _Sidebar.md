@@ -1,5 +1,5 @@
 1. 프로젝트
-   * App소개
+   * 소개
    * 디자인 리소스
 2. 협업환경
    * [팀소개](https://github.com/YJ-HEM/rotte_cinema/wiki)
