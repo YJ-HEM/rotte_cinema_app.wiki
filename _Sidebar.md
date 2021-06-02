@@ -5,4 +5,4 @@
    * [팀소개](https://github.com/YJ-HEM/rotte_cinema/wiki)
    * 개발환경
 3. 개발일지
-   * [전체일정](https://calendar.google.com/calendar/embed?src=jh5pog0crmbh2k3eqhl6iqelic%40group.calendar.google.com&ctz=Asia%2FSeoul)(Ctrl + Click)  
+   * [전체일정](https://calendar.google.com/calendar/embed?src=jh5pog0crmbh2k3eqhl6iqelic%40group.calendar.google.com&ctz=Asia%2FSeoul) (Ctrl + Click)  
