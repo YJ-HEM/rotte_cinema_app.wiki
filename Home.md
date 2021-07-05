@@ -1,1 +1,1 @@
-https://github.com/YJ-HEM/rotte_cinema_web/wiki
+[정보는 이곳에서 확인하세요!](https://github.com/YJ-HEM/rotte_cinema_web/wiki)
